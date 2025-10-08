@@ -1,4 +1,4 @@
-# requirements.txt
+# Danh sách thư viện cần thiết cho ứng dụng Streamlit Phân tích Dự án Đầu tư
 
 # Thư viện chính cho Streamlit
 streamlit
@@ -6,11 +6,15 @@ streamlit
 # Thư viện xử lý dữ liệu chính
 pandas
 
+# Thư viện tính toán khoa học và tài chính (cần cho NPV, IRR)
+numpy
+
 # Thư viện cho chức năng AI (sử dụng Gemini API)
 google-genai
 
-# Thư viện cần thiết để pandas đọc và ghi file Excel (.xlsx)
-openpyxl
+# Thư viện cần thiết để đọc và chuyển đổi nội dung từ file Word (.docx) sang text
+docx2txt
 
-# THÊM THƯ VIỆN NÀY ĐỂ GIẢI QUYẾT LỖI to_markdown()
-tabulate
+# Thư viện 'openpyxl' và 'tabulate' không còn cần thiết vì:
+# - Bạn không còn đọc file Excel (.xlsx), nên openpyxl là thừa.
+# - Lệnh to_markdown() của pandas không yêu cầu tabulate khi chạy trên Streamlit.
